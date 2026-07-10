@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+
+    <link rel="stylesheet" href="./styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+
+        body {
+    display: flex;
+    background-color: #222;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    padding-top: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+    h1{
+    color: #fff ;
+    margin-left: 20px;
+    margin-right: 20px;
+    font-weight: 800;
+    font-family: mono;
+}
+        
+    .rectangle{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content:start;
+    margin-bottom: 10px;
+    
+}
+.square {
+    height:8.5rem;   
+    width: 8.5rem;    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+    @theme {
+
+    --color-mainColor: #222;
+    --color-secondaryColor: #fff;
+
+    --color-clifford: #da373d;
+
+    /*polar nigth*/
+    --color-nord0: #2e3440;
+    --color-nord1: #3b4252;
+    --color-nord2: #434c5e;
+    --color-nord3: #4c566a;
+
+    /* Snow Storm */
+    --color-nord4: #d8dee9;
+    --color-nord5: #e5e9f0;
+    --color-nord6: #eceff4;
+
+    /* Frost */
+    --color-nord7: #8fbcbb ;
+    --color-nord8: #88c0d0 ;
+    --color-nord9: #81a1c1 ;
+    --color-nord10: #5e81ac ;
+
+    /* Aurora */
+    --color-nord11: #bf616a ;
+    --color-nord12: #d08770 ;
+    --color-nord13: #ebcb8b ;
+    --color-nord14: #a3be8c ;
+    --color-nord15: #b48ead ;
+}
+    </style>
+</head>
+
+<body>
+
+    <h1 class="pbe-10 pbs-10 text-5xl font-mono font-black"> Nordic Theme palettes</h1>
+
+    <div class="rectangle text-white border-white border-2 rounded-xl  overflow-hidden">
+
+        <div class="square bg-nord0">#2e3440</div>
+        <div class="square bg-nord1"> #3b4252</div>
+        <div class="square bg-nord2"> #434c5e</div>
+        <div class="square bg-nord3">#4c566a</div>
+
+        <h1>Polar Nigth</h1>
+    </div>
+    <div class="rectangle border-white border-2 rounded-xl  overflow-hidden">
+        <div class="square bg-nord4">#d8dee9</div>
+        <div class="square bg-nord5">#e5e9f0</div>
+        <div class="square bg-nord6">#eceff4</div>
+
+        <h1>Snow Storm</h1>
+    </div>
+    <div class="rectangle border-white border-2 rounded-xl  overflow-hidden">
+
+        <div class="square bg-nord7"> #8fbcbb </div>
+        <div class="square bg-nord8"> #88c0d0 </div>
+        <div class="square bg-nord9"> #81a1c1 </div>
+        <div class="square bg-nord10"> #5e81ac </div>
+        <h1>Frost</h1>
+    </div>
+
+
+    <div class="rectangle border-white border-2 rounded-xl  overflow-hidden">
+
+        <div class="square bg-nord11">#bf616a</div>
+        <div class="square bg-nord12">#d08770</div>
+        <div class="square bg-nord13">#ebcb8b</div>
+        <div class="square bg-nord14">#a3be8c</div>
+        <div class="square bg-nord15">#b48ead</div>
+        <h1>Aurora</h1>
+    </div>
+
+</body>
+
+</html>
